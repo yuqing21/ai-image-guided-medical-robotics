@@ -1,5 +1,7 @@
 # AI- and Image-Guided Robotics for Medical Applications
 
+**[Watch the original Geomagic Touch lab demo (MP4)](geomagic-touch-demo.mp4)**
+
 **We connected a Geomagic Touch to Unity and used the physical stylus to probe three virtual materials.** Most recorded force traces levelled off near **3.3 N**. When the initial bone setting made contact feel jerky, we rescaled the material parameters and tested the stylus again. The table shows the actual Unity settings before and after tuning.
 
 | Virtual material | Stiffness, initial → final | Damping, initial → final |
